@@ -1,0 +1,8 @@
+
+com.ariful.joyarif_english.AppTest:.
+
+Time: 12.555
+
+OK (1 test)
+
+
